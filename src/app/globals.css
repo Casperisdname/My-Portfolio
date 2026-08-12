@@ -1,1 +1,31 @@
 @import "tailwindcss";
+
+@theme {
+  --color-paper: #fafaf8;
+  --color-surface: #ffffff;
+  --color-ink: #1b1f23;
+  --color-muted: #6b7280;
+  --color-line: #e7e5df;
+  --color-accent: #2b6e63;
+  --color-accent-soft: #e4eeec;
+  --color-accent-dim: #4b8b7f;
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
