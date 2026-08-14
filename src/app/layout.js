@@ -18,8 +18,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "AYOMIDE",
-  description: "Personal AI assistant",
+  title: "Olusegun Ayomide | Frontend Developer & Erp Consultant ",
+  description: "My Portfolio",
 };
 
 export default function RootLayout({ children }) {
