@@ -1,3 +1,9 @@
+import Portfolio from "./components/Portfolio";
+
 export default function Home() {
-  return <div>hi</div>;
+  return (
+    <div>
+      <Portfolio />
+    </div>
+  );
 }
