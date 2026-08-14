@@ -27,7 +27,7 @@ export async function POST(request) {
       user_id: DEFAULT_USER_ID,
       title: body.title.trim(),
       priority: body.priority || "medium",
-      due_date: body.due_date || null,
+      due_date: body.due_date ? new Date(body.due_date) : null,
       project_id: body.project_id || null,
     },
     include: { projects: true },
